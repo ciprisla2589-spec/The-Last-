@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quando Estiver Perdido na Escuridão</title>
+  <meta name="description" content="Página estática inspirada no jogo The Last of Us.">
+  <style>
+    :root {
+      --fundo: #121512;
+      --superficie: #1b201a;
+      --texto: #e4e1d6;
+      --suave: #9da394;
+      --musgo: #6d8259;
+      --borda: #2e362c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: var(--fundo);
+      color: var(--texto);
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+    }
+
+    header {
+      border-bottom: 1px solid var(--borda);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+
+    .tag {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--musgo);
+      margin: 0 0 8px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .subtitulo {
+      margin: 0;
+      color: var(--suave);
+      font-style: italic;
+    }
+
+    .banner {
+      margin: 0 0 24px;
+      background-color: var(--superficie);
+      border: 1px solid var(--borda);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .banner img,
+    .banner svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .banner figcaption {
+      padding: 10px 14px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      color: var(--suave);
+      border-top: 1px solid var(--borda);
+    }
+
+    .registro {
+      background-color: var(--superficie);
+      border-left: 3px solid var(--musgo);
+      padding: 16px 18px;
+      margin: 24px 0;
+    }
+
+    .registro h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    .registro ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    footer {
+      border-top: 1px solid var(--borda);
+      padding-top: 16px;
+      margin-top: 32px;
+      color: var(--suave);
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="tag">Zona de Quarentena — Boston</p>
+    <h1>The Last of Us</h1>
+    <p class="subtitulo">"Quando estiver perdido na escuridão, procure a luz."</p>
+  </header>
+
+  <main>
+    <figure class="banner">
+      <!-- Para usar uma foto baixada na mesma pasta, apague o <svg> abaixo e ative esta linha: -->
+      <!-- <img src="capa.jpg" alt="Cidade em ruínas tomada pela vegetação"> -->
+      <svg viewBox="0 0 720 300" role="img" aria-label="Silhueta de prédios em ruínas e emblema estilizado de vaga-lume">
+        <defs>
+          <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#222b22"/>
+            <stop offset="100%" stop-color="#111511"/>
+          </linearGradient>
+        </defs>
+        <rect width="720" height="300" fill="url(#ceu)"/>
+        <polygon points="0,300 0,140 70,120 70,210 130,210 130,95 215,115 215,240 290,240 290,130 355,150 355,300" fill="#171d16"/>
+        <polygon points="410,300 410,125 485,105 485,220 555,220 555,80 640,110 640,195 720,175 720,300" fill="#171d16"/>
+        <g fill="#e4e1d6" opacity="0.92" transform="translate(360 132)">
+          <ellipse cx="0" cy="0" rx="5" ry="28"/>
+          <path d="M-4,-6 C-34,-28 -58,-18 -64,2 C-42,6 -20,4 -4,2 Z"/>
+          <path d="M4,-6 C34,-28 58,-18 64,2 C42,6 20,4 4,2 Z"/>
+          <path d="M-4,8 C-26,12 -42,26 -40,42 C-22,34 -10,22 -3,14 Z"/>
+          <path d="M4,8 C26,12 42,26 40,42 C22,34 10,22 3,14 Z"/>
+        </g>
+        <path d="M0,262 Q120,235 240,260 T480,256 T720,264 L720,300 L0,300 Z" fill="#293524"/>
+      </svg>
+      <figcaption>Prédios abandonados retomados pela vegetação e insígnia inspirada nos Vaga-lumes.</figcaption>
+    </figure>
+
+    <p>Vinte anos após o surto do fungo Cordyceps, Joel e Ellie atravessam cidades em ruínas pelos Estados Unidos em uma jornada marcada por escassez, confiança e escolhas difíceis.</p>
+
+    <section class="registro">
+      <h2>Notas da mochila</h2>
+      <ul>
+        <li><strong>Protagonistas:</strong> Joel Miller e Ellie Williams.</li>
+        <li><strong>Facções:</strong> Vaga-lumes, FEDRA e Caçadores.</li>
+        <li><strong>Suprimentos:</strong> trapos, álcool, lâminas e kits médicos.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <small>Feito com HTML e CSS puros.</small>
+  </footer>
+</body>
+</html>
